@@ -1,0 +1,11 @@
+.menu{
+    background-color: #27a156;
+    color: white;
+    display: block;
+    width: 30%;
+    padding: 10px;
+    height: 100vh;
+}
+*{
+    margin: 0;
+}
